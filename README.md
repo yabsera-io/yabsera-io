@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Yabsera
 
-<!--
-**yabsera-io/yabsera-io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Behavioral Neuroscience Senior at Nova Southeastern University working toward an MD-PhD in computational neuroscience.
 
-Here are some ideas to get you started:
+My research spans ALS Biomarker detection as a Yale VIBES alumni, neurdegeneration in model organisms, and computational microbiology using whole-genome metabolic modeling and flux balance analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently building my computational toolkit to bridge the gap between research and neurotech innovation.
+
+---
+# Research Interest
+- Computational neuroscience
+- Neural interfaces
+- BCI and neuromodulation
+- biological data analysis and metabolic modeling
+
+- #Skills
+- Python (building), Java, HTML
+- qPCR , flux balance analysis , whole genome metabolic modeling
+- Scientific communication and storytelling
+
+##Connect with me
+- LinkedIn: [https://www.linkedin.com/in/yabsera-negussie-72836b175/]
+- Email: yabseranegussie.fds@gmail.com
